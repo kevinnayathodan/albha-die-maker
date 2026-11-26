@@ -1,0 +1,1051 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Albha Die Maker | Plastic Injection Mould Manufacturer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #172b3a;
+        }
+
+        /* ================= HEADER ================= */
+
+        header {
+            background: #071c2c;
+            color: white;
+            padding: 18px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #24a8e0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 28px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #24a8e0;
+        }
+
+        .quote-btn {
+            background: #1689d4;
+            padding: 11px 18px;
+            border-radius: 6px;
+        }
+
+        .quote-btn:hover {
+            background: #24a8e0;
+            color: white;
+        }
+
+        /* ================= HERO ================= */
+
+        .hero {
+            min-height: 650px;
+            background:
+                linear-gradient(rgba(4, 23, 38, 0.78),
+                rgba(4, 23, 38, 0.78)),
+                url("cnc.jpeg");
+
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            align-items: center;
+            padding: 80px 7%;
+        }
+
+        .hero-content {
+            max-width: 720px;
+            color: white;
+        }
+
+        .hero-content small {
+            color: #48c6f4;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: 58px;
+            line-height: 1.1;
+            margin: 20px 0;
+        }
+
+        .hero h1 span {
+            color: #27afe8;
+        }
+
+        .hero p {
+            color: #d5e1e9;
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons a {
+            display: inline-block;
+            padding: 14px 23px;
+            margin-right: 10px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .primary-btn {
+            background: #1689d4;
+            color: white;
+        }
+
+        .primary-btn:hover {
+            background: #24a8e0;
+        }
+
+        .secondary-btn {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .secondary-btn:hover {
+            background: white;
+            color: #071c2c;
+        }
+
+        /* ================= STATS ================= */
+
+        .stats {
+            width: 86%;
+            margin: -50px auto 0;
+            background: white;
+            position: relative;
+            border-radius: 12px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        .stat {
+            text-align: center;
+            padding: 28px 15px;
+            border-right: 1px solid #e2e7eb;
+        }
+
+        .stat:last-child {
+            border-right: none;
+        }
+
+        .stat h2 {
+            color: #1689d4;
+            font-size: 30px;
+        }
+
+        .stat p {
+            color: #657685;
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        /* ================= COMMON SECTION ================= */
+
+        section {
+            padding: 90px 7%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-title small {
+            color: #1689d4;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-title h2 {
+            font-size: 42px;
+            color: #071c2c;
+            margin: 10px 0;
+        }
+
+        .section-title p {
+            color: #657685;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        /* ================= ABOUT ================= */
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            height: 450px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .about-content small {
+            color: #1689d4;
+            font-weight: bold;
+        }
+
+        .about-content h2 {
+            font-size: 40px;
+            color: #071c2c;
+            margin: 12px 0 18px;
+        }
+
+        .about-content p {
+            color: #657685;
+            line-height: 1.8;
+            margin-bottom: 18px;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .features div {
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .features div::before {
+            content: "✓";
+            color: #1689d4;
+            margin-right: 8px;
+        }
+
+        /* ================= CAPABILITIES ================= */
+
+        .capabilities {
+            background: #f4f7fa;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid #e1e8ee;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+
+        .card-icon {
+            width: 55px;
+            height: 55px;
+            background: #e8f5fc;
+            color: #1689d4;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: #071c2c;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #657685;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* ================= PROJECTS ================= */
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .project {
+            height: 300px;
+            position: relative;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .project img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.4s;
+        }
+
+        .project:hover img {
+            transform: scale(1.08);
+        }
+
+        .project-text {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 25px;
+            color: white;
+            background: linear-gradient(transparent, rgba(0,0,0,0.85));
+        }
+
+        .project-text h3 {
+            margin-bottom: 5px;
+        }
+
+        .project-text p {
+            font-size: 13px;
+        }
+
+        /* ================= PROCESS ================= */
+
+        .process {
+            background: #f4f7fa;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .step {
+            background: white;
+            padding: 28px;
+            border-radius: 12px;
+            border: 1px solid #e1e8ee;
+        }
+
+        .step-number {
+            color: #1689d4;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .step h3 {
+            margin: 10px 0;
+            color: #071c2c;
+        }
+
+        .step p {
+            color: #657685;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* ================= CTA ================= */
+
+        .cta {
+            margin: 20px 7% 90px;
+            padding: 60px;
+            border-radius: 15px;
+            background: linear-gradient(120deg, #071c2c, #0b466b);
+            color: white;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .cta h2 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .cta p {
+            color: #cbdce8;
+        }
+
+        /* ================= FOOTER ================= */
+
+        footer {
+            background: #05131f;
+            color: #b9cad6;
+            padding: 55px 7% 20px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        footer h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        footer p,
+        footer a {
+            color: #b9cad6;
+            font-size: 14px;
+            line-height: 1.8;
+            text-decoration: none;
+        }
+
+        footer a {
+            display: block;
+            margin: 7px 0;
+        }
+
+        footer a:hover {
+            color: #24a8e0;
+        }
+
+        .copyright {
+            border-top: 1px solid #263b4b;
+            margin-top: 35px;
+            padding-top: 20px;
+            text-align: center;
+            font-size: 12px;
+        }
+
+        /* ================= WHATSAPP ================= */
+
+        .whatsapp {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+
+            width: 55px;
+            height: 55px;
+
+            border-radius: 50%;
+            background: #1faa59;
+            color: white;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 26px;
+            text-decoration: none;
+
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+        }
+
+        /* ================= MOBILE ================= */
+
+        @media(max-width: 900px) {
+
+            nav {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .stats {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .stat:nth-child(2) {
+                border-right: none;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+
+            .cards {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .projects {
+                grid-template-columns: 1fr;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+
+        @media(max-width: 600px) {
+
+            header {
+                padding: 15px 5%;
+            }
+
+            .hero {
+                padding: 60px 5%;
+            }
+
+            .hero h1 {
+                font-size: 38px;
+            }
+
+            section {
+                padding: 65px 5%;
+            }
+
+            .stats {
+                width: 90%;
+                grid-template-columns: 1fr;
+            }
+
+            .stat {
+                border-right: none;
+                border-bottom: 1px solid #e2e7eb;
+            }
+
+            .stat:last-child {
+                border-bottom: none;
+            }
+
+            .cards,
+            .process-grid,
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title h2 {
+                font-size: 32px;
+            }
+
+            .cta {
+                margin: 10px 5% 65px;
+                padding: 35px 25px;
+            }
+
+            .cta h2 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="logo">
+        ALBHA <span>DIE MAKER</span>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#projects">Projects</a>
+        <a href="#process">Process</a>
+        <a href="#contact" class="quote-btn">Request a Quote</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <small>20+ Years of Experience</small>
+
+        <h1>
+            Precision Moulds.
+            <span>Built for Performance.</span>
+        </h1>
+
+        <p>
+            Albha Die Maker is a professional plastic injection
+            mould manufacturer specializing in automotive,
+            household, industrial and custom mould solutions.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#contact" class="primary-btn">
+                Request a Quote →
+            </a>
+
+            <a href="#projects" class="secondary-btn">
+                View Our Work
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<div class="stats">
+
+    <div class="stat">
+        <h2>20+</h2>
+        <p>Years Experience</p>
+    </div>
+
+    <div class="stat">
+        <h2>CNC</h2>
+        <p>Precision Machining</p>
+    </div>
+
+    <div class="stat">
+        <h2>4+</h2>
+        <p>Mould Categories</p>
+    </div>
+
+    <div class="stat">
+        <h2>100%</h2>
+        <p>Custom Solutions</p>
+    </div>
+
+</div>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+    <div class="about">
+
+        <div class="about-image">
+
+            <img src="plastic injection mould.jpg"
+                 alt="Plastic injection mould">
+
+        </div>
+
+        <div class="about-content">
+
+            <small>ABOUT ALBHA DIE MAKER</small>
+
+            <h2>
+                Engineering the tooling behind quality products.
+            </h2>
+
+            <p>
+                Albha Die Maker is a Mumbai-based plastic mould
+                manufacturing company with more than 20 years
+                of experience in mould making and tooling.
+            </p>
+
+            <p>
+                We specialize in plastic injection moulds,
+                automotive moulds, household moulds and hot
+                runner moulds.
+            </p>
+
+            <div class="features">
+
+                <div>Plastic Injection Moulds</div>
+                <div>Automotive Moulds</div>
+                <div>Household Moulds</div>
+                <div>Hot Runner Moulds</div>
+                <div>CNC Machining</div>
+                <div>Tool Room Facility</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CAPABILITIES ================= -->
+
+<section class="capabilities" id="capabilities">
+
+    <div class="section-title">
+
+        <small>Our Capabilities</small>
+
+        <h2>Professional Mould Solutions</h2>
+
+        <p>
+            Precision tooling solutions designed for
+            reliable and efficient production.
+        </p>
+
+    </div>
+
+
+    <div class="cards">
+
+        <div class="card">
+
+            <div class="card-icon">⚙</div>
+
+            <h3>Injection Moulds</h3>
+
+            <p>
+                Custom plastic injection moulds developed
+                according to component requirements.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">🚗</div>
+
+            <h3>Automotive Moulds</h3>
+
+            <p>
+                Precision moulds for automotive plastic
+                components and engineering applications.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">⌂</div>
+
+            <h3>Household Moulds</h3>
+
+            <p>
+                Reliable mould solutions for household
+                and consumer plastic products.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">◈</div>
+
+            <h3>Hot Runner Moulds</h3>
+
+            <p>
+                Production-focused hot runner tooling
+                for efficient injection moulding.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+    <div class="section-title">
+
+        <small>Our Work</small>
+
+        <h2>Our Mould Manufacturing</h2>
+
+        <p>
+            photographs of your actual moulds,
+            CNC machines and completed projects here.
+        </p>
+
+    </div>
+
+
+    <div class="projects">
+
+        <div class="project">
+
+            <img src="Precision plastic injection tooling..jpeg"
+                 alt="Injection mould">
+
+            <div class="project-text">
+
+                <h3>Injection Mould</h3>
+
+                <p>
+                    Precision plastic injection tooling
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="project">
+
+            <img src="cnc machine.avif"
+                 alt="CNC machining">
+
+            <div class="project-text">
+
+                <h3>CNC Machining</h3>
+
+                <p>
+                    Precision CNC machining and tooling
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="project">
+
+            <img src="custom hot runner mold assembly.webp"
+                 alt="Finished mould">
+
+            <div class="project-text">
+
+                <h3>Finished Mould</h3>
+
+                <p>
+                    Mould assembly and inspection
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROCESS ================= -->
+
+<section class="process" id="process">
+
+    <div class="section-title">
+
+        <small>Our Process</small>
+
+        <h2>From Requirement to Finished Mould</h2>
+
+    </div>
+
+
+    <div class="process-grid">
+
+        <div class="step">
+
+            <div class="step-number">01</div>
+
+            <h3>Requirement</h3>
+
+            <p>
+                Understand the customer's component,
+                material and production requirements.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">02</div>
+
+            <h3>Design & Planning</h3>
+
+            <p>
+                Plan mould construction, components,
+                gating and ejection requirements.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">03</div>
+
+            <h3>CNC & Assembly</h3>
+
+            <p>
+                Machine mould components and complete
+                fitting and mould assembly.
+            </p>
+
+        </div>
+
+
+        <div class="step">
+
+            <div class="step-number">04</div>
+
+            <h3>Trial & Delivery</h3>
+
+            <p>
+                Complete mould trials and prepare the
+                tooling for production and delivery.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT CTA ================= -->
+
+<div class="cta" id="contact">
+
+    <div>
+
+        <h2>Have a Mould Requirement?</h2>
+
+        <p>
+            Contact Albha Die Maker for your next
+            plastic injection mould project.
+        </p>
+
+    </div>
+
+    <a href="johnsonnayathodan@gmail.com"
+       class="primary-btn">
+        Send Enquiry →
+    </a>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-grid">
+
+        <div>
+
+            <h3>ALBHA DIE MAKER</h3>
+
+            <p>
+                Precision plastic injection mould
+                manufacturing with 20+ years of
+                engineering experience.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#capabilities">Capabilities</a>
+            <a href="#projects">Projects</a>
+            <a href="#process">Process</a>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <p>shop no 2 charkop malad (west) Mumbai, Maharashtra, India</p>
+
+            <a href="tel:+919594000544">
+                +91 9594000544
+            </a>
+
+            <a href="johnsonnayathodan@email.com">
+                johnsonnayathodan@gmail.com
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Albha Die Maker.
+        All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- ================= WHATSAPP ================= -->
+
+<a class="whatsapp"
+   href="https://Wa.me/9594000544"
+   target="_blank"
+   aria-label="WhatsApp">
+    ☎
+
+</a>
+
+</body>
+</html>
+```
